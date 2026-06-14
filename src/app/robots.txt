@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tarique-rizwan.com/sitemap.xml

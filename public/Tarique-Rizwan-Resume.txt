@@ -1,0 +1,35 @@
+Tarique Rizwan
+AI Engineer, Product Builder, Problem Solver
+
+Email: rizwtarique4@gmail.com
+Phone: +91 7990097502
+Location: New Delhi, India
+GitHub: https://github.com/rizwtarique
+LinkedIn: https://www.linkedin.com/in/tarique-rizwan-a5a721387/
+
+Professional Summary
+Forward-thinking Computer Science Engineering student with a passion for building intelligent systems. Expertise in AI Engineering and Product Development, with a proven track record of creating scalable software solutions. Winner of multiple hackathons and recognized as a Google Gemini Student Ambassador.
+
+Education
+- Matriculation, Jamia Millia Islamia, 2022
+- Intermediate, Jamia Millia Islamia, 2024
+- B.Tech Computer Science Engineering, Jamia Hamdard University, Expected Graduation: 2029
+
+Core Projects
+VEIL - AI Security Layer
+Enterprise AI security layer that detects, sanitizes, and protects sensitive information before it reaches external AI systems.
+GitHub: https://github.com/rizwtarique/VEIL
+Live Demo: https://veil-ygs8.vercel.app/
+
+AEGIS - AI Financial Advisor
+Conversational AI platform providing personalized financial insights and guidance.
+GitHub: https://github.com/rizwtarique/aegis
+Live Demo: https://aegis-ten-fawn.vercel.app/
+
+Skills
+AI Engineering, Next.js, TypeScript, React, Supabase, Python, LLMs, PostgreSQL, Leadership, Product Design, Problem Solving
+
+Achievements
+- Google Gemini Student Ambassador, 2026
+- IronLabs x AI Collective Hackathon Winner, 2026
+- Technozova Cryptography Winner, 2026
